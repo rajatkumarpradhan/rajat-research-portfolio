@@ -1,0 +1,5 @@
+{
+  "name": "rajat-research-portfolio",
+  "pages_build_output_dir": "./dist",
+  "ai": { "binding": "AI" }
+}

@@ -1,0 +1,11 @@
+import React,{useEffect,useRef,useState} from 'react';
+import CodeMirror from '@uiw/react-codemirror';
+import {python} from '@codemirror/lang-python';
+const key='rajat-code-lab-python-v1';
+export function PythonLab(){
+ const [code,setCode]=useState(()=>localStorage.getItem(key)||'name = "Rajat"\nfor step in range(3):\n    print(f"Hello, {name}! Step {step + 1}")');
+ const [output,setOutput]=useState('Press Run Python. The first run loads Python into your browser and may take a minute.');const [busy,setBusy]=useState(false);const worker=useRef<Worker|null>(null);const runId=useRef(0);
+ useEffect(()=>{try{localStorage.setItem(key,code)}catch{}},[code]);useEffect(()=>()=>worker.current?.terminate(),[]);
+ const run=()=>{worker.current?.terminate();const instance=new Worker(new URL('./python-worker.mjs',import.meta.url),{type:'module'});worker.current=instance;const id=++runId.current;setBusy(true);setOutput('Loading Python in an isolated worker...');const timeout=setTimeout(()=>{if(id===runId.current){instance.terminate();setBusy(false);setOutput('This run timed out. Try a shorter program.')}},45000);instance.onmessage=event=>{if(event.data.id!==id)return;if(event.data.status==='loading'){setOutput('Loading Python runtime...');return}clearTimeout(timeout);setBusy(false);setOutput(event.data.output);instance.terminate()};instance.onerror=()=>{clearTimeout(timeout);setBusy(false);setOutput('Python could not load in this browser. Check your connection and try again.');instance.terminate()};instance.postMessage({id,code})};
+ return <div className="python-lab"><div className="lab-toolbar"><strong>main.py</strong><button className="lab-run" disabled={busy} onClick={run}>{busy?'Loading / running...':'▶ Run Python'}</button></div><div className="lab-layout"><div className="lab-editor"><CodeMirror value={code} height="320px" theme="dark" extensions={[python()]} onChange={setCode}/></div><div className="python-output"><strong>OUTPUT</strong><pre>{output}</pre></div></div><p className="lab-footnote">Python runs locally using Pyodide, a browser WebAssembly runtime. Some packages and system access are unavailable. Long or stuck programs stop after 45 seconds. No server executes your Python code.</p></div>
+}
