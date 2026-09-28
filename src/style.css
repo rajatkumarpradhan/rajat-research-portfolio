@@ -233,3 +233,6 @@
 @media(prefers-reduced-motion:reduce){.scout-tile-art img,.singing-robot,.singing-robot .bot-smile,.singing-robot .film-reels,.song-notes,.dance-trail{animation:none!important}}
 /* Keep the film robot above the heading on narrow screens. */
 @media(max-width:750px){.assistant-head{display:flex;flex-direction:column-reverse;align-items:stretch;padding-top:0;gap:24px}.assistant-head .singing-robot{position:relative;top:auto;right:auto;margin:0 auto 6px;transform:none;transform-origin:center;opacity:1}.assistant-head h2{position:relative}}
+
+/* The ninth research card fills its own row instead of leaving an empty half-grid. */
+.projects>.project.log-feature{grid-column:1/-1;min-height:220px}.projects>.project.log-feature>div:nth-child(2){max-width:720px}@media(max-width:750px){.projects>.project.log-feature{grid-column:1;min-height:210px}}
