@@ -207,3 +207,29 @@
 .site.palette-indigo:not(.lamp-on) .code-wave-screen{background:#101631bb}
 
 @media(max-width:750px){.site.palette-indigo:not(.lamp-on) .code-wave-film .night-dragon{object-fit:cover;object-position:40% center;transform:translateX(74px);opacity:.85}.site.palette-indigo:not(.lamp-on) .code-wave-shade{background:linear-gradient(90deg,#0b1035c9 0%,#0d153c6b 60%,#0b113036 100%),linear-gradient(0deg,#090e2c62,transparent 70%)}}
+
+/* Midnight keeps the ocean, graded indigo. */
+.site.palette-indigo:not(.lamp-on) .code-wave-film{background:#151b45 url('./photos/beach-poster.jpg') center 48%/cover no-repeat}
+.site.palette-indigo:not(.lamp-on) .code-wave-film video{display:block;filter:hue-rotate(78deg) saturate(.62) brightness(.86);opacity:.9}
+.site.palette-indigo:not(.lamp-on) .code-wave-shade{background:linear-gradient(90deg,#10183fcc 0%,#151d44a6 41%,#1016368c 100%),linear-gradient(0deg,#0b12338a,transparent 72%)}
+@media(max-width:750px){.site.palette-indigo:not(.lamp-on) .code-wave-shade{background:linear-gradient(90deg,#10183fd4,#151d448f 66%,#1016367a),linear-gradient(0deg,#0b12337a,transparent 70%)}}
+/* Silent, always-on robot performances. Respect motion controls. */
+.scout-tile-art{position:relative;transform-origin:50% 75%}
+.site:not(.reduced) .scout-tile-art img{animation:scoutMoonwalk 5.2s ease-in-out infinite}
+.site:not(.reduced) .scout-tile-art .dance-trail{animation:scoutSpark 2.6s ease-in-out infinite}
+.dance-trail{position:absolute;left:4%;top:11%;font-size:15px;color:#e5c9ff;letter-spacing:8px;pointer-events:none}
+.site:not(.reduced) .singing-robot{animation:singerSway 3s ease-in-out infinite}
+.site:not(.reduced) .singing-robot .bot-smile{animation:singerMouth 1.2s ease-in-out infinite}
+.site:not(.reduced) .singing-robot .film-reels{animation:singerReels 2.4s ease-in-out infinite}
+.song-notes{position:absolute;right:-34px;top:-20px;color:#d7c8ff;font-size:19px;letter-spacing:6px;text-shadow:0 0 16px #b5a1f3;z-index:4;pointer-events:none}
+.site:not(.reduced) .song-notes{animation:notesFloat 3.2s ease-in-out infinite}
+.site.lamp-on .song-notes{color:#9c668b}
+@keyframes scoutMoonwalk{0%,100%{transform:translateX(-6px) rotate(-4deg) scale(1)}20%{transform:translateX(16px) rotate(7deg) scale(1.04)}38%{transform:translateX(26px) rotate(-9deg) scale(.98)}60%{transform:translateX(-16px) rotate(6deg) scale(1.04)}79%{transform:translateX(-24px) rotate(-5deg) scale(1)}}
+@keyframes scoutSpark{0%,100%{opacity:.45;transform:translate(-3px,5px)}50%{opacity:1;transform:translate(12px,-13px)}}
+@keyframes singerSway{0%,100%{transform:translateY(0) rotate(-5deg)}25%{transform:translateY(-9px) rotate(4deg)}50%{transform:translateY(2px) rotate(7deg)}75%{transform:translateY(-7px) rotate(-4deg)}}
+@keyframes singerMouth{0%,100%{transform:scaleY(.55)}35%,65%{transform:scaleY(1.4)}}
+@keyframes singerReels{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(8deg)}}
+@keyframes notesFloat{0%,100%{transform:translate(0,9px);opacity:.5}50%{transform:translate(8px,-14px);opacity:1}}
+@media(prefers-reduced-motion:reduce){.scout-tile-art img,.singing-robot,.singing-robot .bot-smile,.singing-robot .film-reels,.song-notes,.dance-trail{animation:none!important}}
+/* Keep the film robot above the heading on narrow screens. */
+@media(max-width:750px){.assistant-head{display:flex;flex-direction:column-reverse;align-items:stretch;padding-top:0;gap:24px}.assistant-head .singing-robot{position:relative;top:auto;right:auto;margin:0 auto 6px;transform:none;transform-origin:center;opacity:1}.assistant-head h2{position:relative}}

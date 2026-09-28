@@ -1,13 +1,9 @@
 # Rajat Kumar Pradhan - research portfolio
 
-React/Vite single-page portfolio, with Cloudflare Pages Functions under `functions/api/` for the research assistant, image, vision and starter-site endpoints. The source was packaged from the workspace used for the September 28, 2026 Cloudflare Pages deployment at https://3740df27.rajat-kumar-pradhan.pages.dev/ . The only intentional code difference in this archive is that the public-form access key literal was replaced with `REPLACE_WITH_WEB3FORMS_ACCESS_KEY` before sharing source. The form is currently disabled in the app (`contactReady=false`), so replacing that value is not needed to reproduce the current behavior. Do not commit a private key to GitHub.
+Custom React/Vite portfolio, with a Cloudflare Worker with static assets and a research-guide endpoint. Run `npm ci && npm run build`; in Workers Builds use production branch `main`, build command `npm run build`, deploy command `npx wrangler deploy`. The `wrangler.jsonc` names the Worker `rajat-kumar-pradhan`, serves `dist` as SPA assets, sends `/api/*` to `worker/index.js`, and declares the Workers AI binding `AI`. The deployed URL is a `*.workers.dev` URL until a custom domain is attached; actual deployment and AI must be tested before claiming they work.
 
-## Build and run
+The contact form is intentionally not active here. The site links to Rajat's LinkedIn, GitHub and Instagram instead. Its earlier Netlify version used Netlify Forms, which does not carry across hosts. Do not add API keys or visitor data to this repository.
 
-- Node.js 20+ recommended.
-- `npm ci`
-- `npm run dev` for local Vite preview (Pages Functions do not run under the Vite server).
-- `npm run build` outputs static files to `dist/`.
-- Cloudflare Pages: connect the GitHub repo, use `npm run build` and output directory `dist`; Pages automatically detects `functions/api/`. Configure Workers AI binding `AI` in the Pages project for the AI endpoints, then test the endpoints live. Alternatively run `npx wrangler pages deploy dist --project-name rajat-kumar-pradhan` after configuring the Pages project and bindings. Do not replace the existing Netlify site until explicitly requested.
+The Code Lab includes the CheerpJ Java runtime compiler JAR under `public/tools.jar`, which is required for the Java exercise. Personal photos and beach footage are bundled for this portfolio, not licensed for reuse in other projects. The beach footage is credited in the site.
 
-The older `worker/` and `wrangler.jsonc` files are an alternate Workers-with-static-assets path, not the Pages deployment described above. `public/tools.jar` is needed by the in-browser Java lab and should be retained. Personal photos and beach footage are bundled for this portfolio, not licensed for reuse in other projects; beach footage is credited on the site. The site links to GitHub, LinkedIn and Instagram. The contact form is currently disabled; do not claim email delivery works. Some interactive features, including Java compilation, beach video playback and generated starter ZIPs, have not been fully verified across browsers.
+Note: the contact-form access-key literal in `src/App.tsx` is the placeholder `REPLACE_WITH_WEB3FORMS_ACCESS_KEY`; the form is disabled in the app (`contactReady=false`), so no replacement is needed to reproduce current behavior. Do not commit a private key to GitHub.
