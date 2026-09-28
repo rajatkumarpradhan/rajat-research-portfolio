@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 510" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#080f2c"/><stop offset=".62" stop-color="#1d2653"/><stop offset="1" stop-color="#353969"/></linearGradient>
+ <radialGradient id="moon"><stop stop-color="#e9e6ff"/><stop offset=".6" stop-color="#b5abf8"/><stop offset="1" stop-color="#aaa0ef" stop-opacity="0"/></radialGradient>
+ <linearGradient id="body" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#9594cb"/><stop offset=".5" stop-color="#5f689e"/><stop offset="1" stop-color="#30385e"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<path fill="url(#sky)" d="M0 0h1440v510H0z"/>
+<g fill="#cfcaff"><circle cx="126" cy="55" r="2"/><circle cx="231" cy="122" r="1.5"/><circle cx="438" cy="29" r="1"/><circle cx="618" cy="84" r="2"/><circle cx="816" cy="40" r="1.5"/><circle cx="1064" cy="70" r="2"/><circle cx="1277" cy="28" r="1.3"/><circle cx="1376" cy="144" r="2"/><circle cx="971" cy="174" r="1"/><circle cx="352" cy="179" r="1"/></g>
+<circle cx="765" cy="139" r="106" fill="url(#moon)" opacity=".64"/><circle cx="765" cy="139" r="57" fill="#d9d3ff" opacity=".8"/>
+<path d="M0 390 Q180 290 330 365T665 340T1030 330T1440 350V510H0Z" fill="#323d69" opacity=".75"/><path d="M0 449 Q225 330 425 422T810 401T1190 396T1440 405V510H0Z" fill="#171e42"/>
+<!-- A hand-drawn guardian dragon gliding over the night ridge. -->
+<g transform="translate(240 102) rotate(-8 280 130)">
+ <path d="M213 163 Q54 85 20 19 Q90 77 137 76 L113 5 Q171 62 227 75 Q325 -13 424 20 Q389 86 315 143Z" fill="#6676ae" stroke="#c4beed" stroke-width="4" stroke-linejoin="round"/>
+ <path d="M229 170 Q340 30 475 31 L445 97 Q401 82 367 131 L448 146 Q374 194 298 193Z" fill="#505f95" stroke="#a9a9d9" stroke-width="4" stroke-linejoin="round"/>
+ <path d="M188 151 Q250 111 338 136 Q390 157 447 133 Q466 114 488 112 L517 123 Q526 110 545 109 L550 121 L577 133 L555 145 Q559 168 541 170 L513 159 Q472 178 430 177 Q394 201 347 189 Q274 198 224 171Z" fill="url(#body)" stroke="#ddd7ff" stroke-width="5" stroke-linejoin="round"/>
+ <path d="M191 150 Q90 124 45 191 Q14 250 -27 221 Q25 276 70 232 Q100 199 174 190 L244 174Z" fill="#56669a" stroke="#aba9d9" stroke-width="4"/>
+ <path d="M425 137 L433 92 L451 129 L465 88 L481 121 L499 99 L500 141" fill="#a4a7da" stroke="#d7d2f3" stroke-width="3"/>
+ <path d="M324 181 l-26 52 34-24 25 19-12-40M400 178 l-11 44 28-19 19 19-7-44" fill="#6574a6" stroke="#b1b5e6" stroke-width="3"/>
+ <circle cx="534" cy="137" r="4" fill="#f8d2e9"/><path d="M546 153q-16 8-29 2" fill="none" stroke="#2f3158" stroke-width="3" stroke-linecap="round"/>
+ <path d="M569 154 Q624 150 655 135" fill="none" stroke="#b8b3ed" stroke-width="3" opacity=".8"/>
+</g>
+<path d="M0 475 Q300 450 580 479T1130 471T1440 472" fill="none" stroke="#999bd7" stroke-width="2" opacity=".3"/>
+</svg>
