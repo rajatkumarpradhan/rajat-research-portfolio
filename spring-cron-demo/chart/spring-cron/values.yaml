@@ -1,0 +1,15 @@
+image:
+  repository: spring-cron-demo
+  tag: "0.1.0"
+  pullPolicy: IfNotPresent
+schedule: "*/5 * * * *"
+timeZone: "Etc/UTC"
+concurrencyPolicy: Forbid
+successfulJobsHistoryLimit: 2
+failedJobsHistoryLimit: 2
+resources:
+  requests:
+    cpu: 100m
+    memory: 128Mi
+  limits:
+    memory: 512Mi
