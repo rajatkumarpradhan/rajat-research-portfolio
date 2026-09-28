@@ -244,3 +244,15 @@
 .beyond-section .photo-credit{clear:both;margin:28px 0 0;padding:15px 0 0;border-top:1px solid var(--stroke,#69718b66);text-align:left;font-size:11px;line-height:1.6;color:var(--soft,#aab9ba)}
 .beyond-section .photo-credit a{text-decoration:underline;text-underline-offset:2px}
 @media(max-width:750px){.beyond-section .photo-grid figure img{height:210px}.beyond-section .photo-grid figcaption{min-height:48px;padding:10px 12px;font-size:9px}.beyond-section .photo-credit{margin-top:24px}}
+/* Keep the single-file Python and Java labs compact: no 480px web-preview minimum. */
+.python-lab .lab-layout,.java-lab .lab-layout{min-height:0;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
+.python-lab .lab-editor,.java-lab .lab-editor{height:360px;min-height:0;overflow:auto}
+.python-lab .lab-editor .cm-editor,.java-lab .lab-editor .cm-editor{height:100%!important;min-height:0}
+.python-lab .python-output,.java-lab .java-output{height:360px;min-height:0;min-width:0;overflow:auto}
+.python-lab .lab-toolbar,.java-lab .lab-toolbar{min-height:56px;flex-wrap:nowrap}
+.python-lab .lab-toolbar .lab-run,.java-lab .lab-toolbar .lab-run{margin-left:auto;white-space:nowrap}
+@media(max-width:850px){.python-lab .lab-layout,.java-lab .lab-layout{grid-template-columns:minmax(0,1fr)}.python-lab .lab-editor,.java-lab .lab-editor{height:300px}.python-lab .python-output,.java-lab .java-output{height:230px}}
+@media(max-width:450px){.python-lab .lab-editor,.java-lab .lab-editor{height:280px}.python-lab .python-output,.java-lab .java-output{height:220px}}
+/* Code and output surfaces stay dark even when the rose palette colors the surrounding lab. */
+.site.lamp-on .python-lab .lab-editor,.site.lamp-on .java-lab .lab-editor{background:#282c34!important;color:#e9edf5!important}
+.site.lamp-on .python-lab .python-output,.site.lamp-on .java-lab .java-output{background:#171e32!important;color:#e9edf5!important}

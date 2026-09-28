@@ -1,6 +1,6 @@
 # Rajat Kumar Pradhan - research portfolio
 
-React/Vite single-page portfolio, with Cloudflare Pages Functions under `functions/api/` for the research assistant, image, vision and starter-site endpoints. The source was packaged from the workspace used for the September 28, 2026 Cloudflare Pages deployment at https://119cadda.rajat-kumar-pradhan.pages.dev/ . The only intentional code difference in this archive is that the public-form access key literal was replaced with `REPLACE_WITH_WEB3FORMS_ACCESS_KEY` before sharing source. The form is currently disabled in the app (`contactReady=false`), so replacing that value is not needed to reproduce the current behavior. Do not commit a private key to GitHub.
+React/Vite single-page portfolio, with Cloudflare Pages Functions under `functions/api/` for the research assistant, image, vision and starter-site endpoints. The source was packaged from the workspace used for the September 28, 2026 Cloudflare Pages deployment at https://bd9fd2db.rajat-kumar-pradhan.pages.dev/ . The only intentional code difference in this archive is that the public-form access key literal was replaced with `REPLACE_WITH_WEB3FORMS_ACCESS_KEY` before sharing source. The form is currently disabled in the app (`contactReady=false`), so replacing that value is not needed to reproduce the current behavior. Do not commit a private key to GitHub.
 
 ## Build and run
 
