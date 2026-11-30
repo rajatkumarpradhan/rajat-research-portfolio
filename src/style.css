@@ -256,3 +256,27 @@
 /* Code and output surfaces stay dark even when the rose palette colors the surrounding lab. */
 .site.lamp-on .python-lab .lab-editor,.site.lamp-on .java-lab .lab-editor{background:#282c34!important;color:#e9edf5!important}
 .site.lamp-on .python-lab .python-output,.site.lamp-on .java-lab .java-output{background:#171e32!important;color:#e9edf5!important}
+/* Nov 2026 upgrade: portfolio stats, project search, NEW badge */
+.work-stats{display:flex;align-items:center;gap:26px;flex-wrap:wrap;margin:-24px 0 26px;padding:14px 0;border-top:1px solid #ffffff22;border-bottom:1px solid #ffffff22;color:#9db4b2;font-size:10px;letter-spacing:.12em;font-family:Manrope,sans-serif;text-transform:uppercase}
+.work-stats strong{font-size:15px;color:#bad8ca;margin-right:6px;letter-spacing:0}
+.work-stats a{margin-left:auto;color:#d2e8de;font-size:10px;letter-spacing:.12em;border-bottom:1px solid #6d8a82;padding-bottom:3px;text-transform:uppercase}
+.work-stats a:hover{color:#fff}
+.project-search{margin-left:auto;border:1px solid #516163;background:#0d1820;color:#e5ecec;padding:10px 14px;font-size:11px;font-family:inherit;min-width:190px;border-radius:2px}
+.project-search::placeholder{color:#71858a}
+.project-search:focus{outline:2px solid #a4d1c4;outline-offset:1px}
+.project-new{font-style:normal;font-family:Manrope,sans-serif;font-size:8px;letter-spacing:.14em;color:#10211e!important;background:#a4d1c4;border-radius:20px;padding:3px 8px;margin-left:8px;vertical-align:2px}
+.project-empty{color:#c5d8d2;font-size:12px;padding:26px 4px;letter-spacing:.04em}
+.palette-indigo .project-search{background:#12173a;border-color:#4a4f7e;color:#e8e9fb}
+.palette-indigo .project-search::placeholder{color:#7d83ad}
+.palette-indigo .work-stats{border-color:#ffffff22;color:#a3a8d6}
+.palette-indigo .work-stats strong{color:#c6c2ff}
+.palette-indigo .work-stats a{color:#d5d1fb;border-color:#7d7ab0}
+.palette-indigo .project-new{background:#c6c2ff;color:#17143d!important}
+.lamp-on .work-stats{border-color:#c3c2d8;color:#4a5679}
+.lamp-on .work-stats strong{color:#67569d}
+.lamp-on .work-stats a{color:#3a4770;border-color:#9b98b8}
+.lamp-on .project-search{background:#fbfbfd;border-color:#b9b7d0;color:#1d2545}
+.lamp-on .project-search::placeholder{color:#8a90ad}
+.lamp-on .project-new{background:#67569d;color:#fff!important}
+.lamp-on .project-empty{color:#425171}
+@media(max-width:750px){.work-stats{gap:14px;margin:-12px 0 20px}.work-stats a{margin-left:0}.project-search{margin-left:0;flex:1;min-width:140px}}
