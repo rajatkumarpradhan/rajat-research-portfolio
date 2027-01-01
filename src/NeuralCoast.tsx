@@ -11,10 +11,10 @@ export function NeuralCoast({motion}:{motion:boolean}){
   const leave=()=>{pointer.x=-1000;pointer.y=-1000};
   const draw=()=>{ctx.clearRect(0,0,w,h);clock++;const t=clock*.011;
    // Calm illuminated arcs over the shoreline, an AI research diagram rather than an opaque mask.
-   ctx.lineWidth=1;for(let i=0;i<4;i++){ctx.beginPath();const y=h*(.23+i*.18);ctx.moveTo(0,y+16*Math.sin(t+i));ctx.bezierCurveTo(w*.27,y-55,w*.62,y+70,w,y-12*Math.sin(t*.75+i));ctx.strokeStyle=`rgba(117,229,219,${.075+i*.013})`;ctx.stroke()}
-   for(let i=0;i<points.length;i++){const a=points[i];if(motion){a.x+=a.vx;a.y+=a.vy;if(a.x<0||a.x>w)a.vx*=-1;if(a.y<0||a.y>h)a.vy*=-1}const pd=Math.hypot(a.x-pointer.x,a.y-pointer.y);if(pd<160){ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(pointer.x,pointer.y);ctx.strokeStyle=`rgba(170,255,220,${(1-pd/160)*.27})`;ctx.lineWidth=.7;ctx.stroke()}
-    for(let j=i+1;j<points.length;j++){const b=points[j],dist=Math.hypot(a.x-b.x,a.y-b.y);if(dist<145){ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.strokeStyle=`rgba(133,241,222,${(1-dist/145)*.30})`;ctx.lineWidth=.65;ctx.stroke()}}
-    const glow=ctx.createRadialGradient(a.x,a.y,0,a.x,a.y,a.r*8);glow.addColorStop(0,'rgba(181,255,221,.58)');glow.addColorStop(.35,'rgba(98,230,221,.17)');glow.addColorStop(1,'rgba(98,230,221,0)');ctx.fillStyle=glow;ctx.beginPath();ctx.arc(a.x,a.y,a.r*8,0,Math.PI*2);ctx.fill();ctx.fillStyle='#c3fff0';ctx.globalAlpha=.48;ctx.beginPath();ctx.arc(a.x,a.y,a.r,0,Math.PI*2);ctx.fill();ctx.globalAlpha=1;
+   ctx.lineWidth=1;for(let i=0;i<4;i++){ctx.beginPath();const y=h*(.23+i*.18);ctx.moveTo(0,y+16*Math.sin(t+i));ctx.bezierCurveTo(w*.27,y-55,w*.62,y+70,w,y-12*Math.sin(t*.75+i));ctx.strokeStyle=`rgba(212,180,131,${.07+i*.012})`;ctx.stroke()}
+   for(let i=0;i<points.length;i++){const a=points[i];if(motion){a.x+=a.vx;a.y+=a.vy;if(a.x<0||a.x>w)a.vx*=-1;if(a.y<0||a.y>h)a.vy*=-1}const pd=Math.hypot(a.x-pointer.x,a.y-pointer.y);if(pd<160){ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(pointer.x,pointer.y);ctx.strokeStyle=`rgba(232,213,181,${(1-pd/160)*.28})`;ctx.lineWidth=.7;ctx.stroke()}
+    for(let j=i+1;j<points.length;j++){const b=points[j],dist=Math.hypot(a.x-b.x,a.y-b.y);if(dist<145){ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.strokeStyle=`rgba(212,180,131,${(1-dist/145)*.28})`;ctx.lineWidth=.65;ctx.stroke()}}
+    const glow=ctx.createRadialGradient(a.x,a.y,0,a.x,a.y,a.r*8);glow.addColorStop(0,'rgba(244,232,206,.5)');glow.addColorStop(.35,'rgba(212,180,131,.16)');glow.addColorStop(1,'rgba(212,180,131,0)');ctx.fillStyle=glow;ctx.beginPath();ctx.arc(a.x,a.y,a.r*8,0,Math.PI*2);ctx.fill();ctx.fillStyle='#f0e2c4';ctx.globalAlpha=.5;ctx.beginPath();ctx.arc(a.x,a.y,a.r,0,Math.PI*2);ctx.fill();ctx.globalAlpha=1;
    }
    if(motion)raf=requestAnimationFrame(draw)
   };

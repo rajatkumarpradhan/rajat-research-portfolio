@@ -13,7 +13,7 @@ type Files=Record<FileKey,string>;
 const storageKey='rajat-code-lab-v1';
 const starter:Files={
  'index.html':'<main class="card">\n  <span class="eyebrow">YOUR FIRST PROJECT</span>\n  <h1>Hello, builder 👋</h1>\n  <p>Edit HTML, CSS and JavaScript. Then press Run to see it here.</p>\n  <button id="hello">Click me</button>\n</main>',
- 'style.css':'* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #0a2430; color: #effff7; font-family: system-ui, sans-serif; }\n.card { max-width: 500px; padding: 32px; margin: 18px; background: #153d46; border: 1px solid #60a99d; border-radius: 18px; box-shadow: 0 20px 50px #001923; }\n.eyebrow { color: #a2e7d6; font-size: 11px; letter-spacing: .18em; }\nh1 { font-size: 32px; }\nbutton { background: #bce7d8; color: #10342c; border: 0; border-radius: 6px; padding: 12px 18px; cursor: pointer; }',
+ 'style.css':'* { box-sizing: border-box; }\nbody { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #0c0a08; color: #f6f0e6; font-family: Georgia, serif; }\n.card { max-width: 500px; padding: 32px; margin: 18px; background: #16130f; border: 1px solid #d4b483; border-radius: 18px; box-shadow: 0 20px 50px #0008; }\n.eyebrow { color: #d4b483; font-size: 11px; letter-spacing: .18em; font-family: system-ui, sans-serif; }\nh1 { font-size: 32px; }\nbutton { background: #ead9b8; color: #1a140c; border: 0; border-radius: 999px; padding: 12px 18px; cursor: pointer; }',
  'script.js':'const button = document.querySelector("#hello");\nbutton.addEventListener("click", () => {\n  button.textContent = "It works! 🎉";\n  console.log("Your project is running.");\n});'
 };
 const keys:FileKey[]=['index.html','style.css','script.js'];
